@@ -1,0 +1,19 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewData["title"]</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/DemoWebApp.styles.css" asp-append-version="true" />
+    @RenderSection("style")
+    @RenderSection("script")
+</head>
+<body>
+    <div class="col-sm-3">
+        @await Component.InvokeAsync("NavBar")
+    </div>
+    <div>
+        @RenderBody()
+    </div>
+</body>
+</html>

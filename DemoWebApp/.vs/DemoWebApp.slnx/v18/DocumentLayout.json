@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\source\\repos\\DemoWebApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4E41277-98E7-4EFA-B4EB-E0CBC36506E1}|..\\CookieAuthentication\\CookieAuthentication.csproj|c:\\users\\admin\\source\\repos\\cookieauthentication\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07AFC27-E6C9-4C0E-B44E-EA8E3B9093D1}|..\\WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\admin\\source\\repos\\webapidemo\\controllers\\valuescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07AFC27-E6C9-4C0E-B44E-EA8E3B9093D1}|..\\WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\admin\\source\\repos\\webapidemo\\repositories\\ivaluerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07AFC27-E6C9-4C0E-B44E-EA8E3B9093D1}|..\\WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\admin\\source\\repos\\webapidemo\\models\\value.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07AFC27-E6C9-4C0E-B44E-EA8E3B9093D1}|..\\WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\admin\\source\\repos\\webapidemo\\repositories\\valuerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07AFC27-E6C9-4C0E-B44E-EA8E3B9093D1}|..\\WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\admin\\source\\repos\\webapidemo\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B07AFC27-E6C9-4C0E-B44E-EA8E3B9093D1}|..\\WebAPIDemo\\WebAPIDemo.csproj|c:\\users\\admin\\source\\repos\\webapidemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\CookieAuthentication\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\CookieAuthentication\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\CookieAuthentication\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\CookieAuthentication\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:58:23.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ValueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Repositories\\ValueRepository.cs",
+              "RelativeDocumentMoniker": "..\\WebAPIDemo\\Repositories\\ValueRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Repositories\\ValueRepository.cs",
+              "RelativeToolTip": "..\\WebAPIDemo\\Repositories\\ValueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:17:28.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IValueRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Repositories\\IValueRepository.cs",
+              "RelativeDocumentMoniker": "..\\WebAPIDemo\\Repositories\\IValueRepository.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Repositories\\IValueRepository.cs",
+              "RelativeToolTip": "..\\WebAPIDemo\\Repositories\\IValueRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:14:08.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Value.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Models\\Value.cs",
+              "RelativeDocumentMoniker": "..\\WebAPIDemo\\Models\\Value.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Models\\Value.cs",
+              "RelativeToolTip": "..\\WebAPIDemo\\Models\\Value.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:11:15.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ValuesController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Controllers\\ValuesController.cs",
+              "RelativeDocumentMoniker": "..\\WebAPIDemo\\Controllers\\ValuesController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Controllers\\ValuesController.cs",
+              "RelativeToolTip": "..\\WebAPIDemo\\Controllers\\ValuesController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T07:08:56.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Program.cs",
+              "RelativeDocumentMoniker": "..\\WebAPIDemo\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Program.cs",
+              "RelativeToolTip": "..\\WebAPIDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:59:23.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "..\\WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\source\\repos\\WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "..\\WebAPIDemo\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-26T06:59:18.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

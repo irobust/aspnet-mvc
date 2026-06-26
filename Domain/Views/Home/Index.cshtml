@@ -1,0 +1,16 @@
+﻿@model IList<Domain.Entities.Product>
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+<ul>
+@foreach(var p in @Model)
+{
+   @:<li>@p.Name (@(@p.Category != null ? p.Category.Name + p.Category.Id : "No Category"))</li>
+}
+</ul>
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://docs.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>

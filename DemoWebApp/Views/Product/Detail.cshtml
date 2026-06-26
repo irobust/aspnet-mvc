@@ -1,0 +1,7 @@
+﻿@model Product
+
+<div>
+    <div>Id: @Model.id</div>
+    <span>Name: @Model.name</span>
+    <span class="@(Model.price > 100 ? "highlight" : "normal")">(Price: @Model.price)</span>
+</div>

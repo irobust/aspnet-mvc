@@ -1,0 +1,31 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.input-validation-error{
+    background-color: rgb(255, 0, 0, 0.2);
+    border: 3px solid red;
+}
+
+.validation-summary-errors{
+    color: red;
+}
+
+.highlight{
+    color: darkgreen;
+}

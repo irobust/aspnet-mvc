@@ -1,0 +1,13 @@
+﻿@model IList<Product>
+
+@Html.ActionLink("Home", actionName: "Index", controllerName: "Product")
+
+@foreach(var p in @Model)
+{
+    @Html.RouteLink(p.name, new
+        {
+            controller = "Product",
+            action = p.id?.ToString() ?? "1",
+        }, new { @class = "btn btn-primary" }
+    )
+}

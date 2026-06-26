@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../AuthenticationDemo/AuthenticationDemo.csproj" Id="5cdf3836-2d84-4c78-b9f7-79359b6c757a" />
+  <Project Path="../CookieAuthentication/CookieAuthentication.csproj" Id="e4e41277-98e7-4efa-b4eb-e0cbc36506e1" />
+  <Project Path="../DemoAppTest/DemoAppTest.csproj" Id="31979390-549f-4ea9-8fb0-88ce92629794" />
+  <Project Path="../Domain/Domain.csproj" Id="28c5900a-6dfd-43cd-882e-ce7ab2189da3" />
+  <Project Path="../WebAPIDemo/WebAPIDemo.csproj" Id="b07afc27-e6c9-4c0e-b44e-ea8e3b9093d1" />
+  <Project Path="DemoWebApp.csproj" />
+</Solution>

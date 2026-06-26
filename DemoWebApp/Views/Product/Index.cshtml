@@ -1,0 +1,34 @@
+﻿@using DemoWebApp.Extensions
+@model DemoWebApp.Models.ShoppingCart
+
+<div>
+    <ul>
+        @foreach(var product in @Model.products)
+        {
+            @* @:<li>@product.name</li> *@
+
+            @if (product.price != null)
+            {
+                @await Html.PartialAsync("ProductItem", product)
+            }
+        }
+    </ul>
+    <div>Total = @ViewData["total"]</div>
+    <button onclick="hello()"></button>
+</div>
+
+@section style{
+    <style>
+        body{
+            background: #aaa;
+        }
+    </style>
+}
+
+@section script{
+    <script>
+        var hello = function(){
+            alert("Hell");
+        }
+    </script>
+}
